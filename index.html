@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog Page</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: black;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .blog-container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .post {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(255,255,255,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(255,255,255,0.5);
+        }
+
+        .post h2 {
+            color: #222;
+            margin-bottom: 8px;
+        }
+
+        .details {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .post p {
+            color: #444;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Simple Blog</h1>
+
+    <div class="blog-container">
+
+        <div class="post">
+            <h2>Exploring Web Development</h2>
+            <div class="details">
+                By John Smith | July 10, 2025
+            </div>
+            <p>
+                Web development combines creativity and technology to build 
+                engaging websites. Learning HTML, CSS, and JavaScript is the 
+                first step toward becoming a web developer.
+            </p>
+        </div>
+
+        <div class="post">
+            <h2>Benefits of Daily Reading</h2>
+            <div class="details">
+                By Sarah Johnson | August 15, 2025
+            </div>
+            <p>
+                Reading every day improves knowledge, vocabulary, and critical 
+                thinking skills. Even 20 minutes of reading can improve your 
+                personal growth and creativity.
+            </p>
+        </div>
+
+        <div class="post">
+            <h2>Healthy Lifestyle Habits</h2>
+            <div class="details">
+                By Michael Lee | September 5, 2025
+            </div>
+            <p>
+                A healthy lifestyle includes regular exercise, balanced meals, 
+                proper sleep, and managing stress for better physical and 
+                mental well-being.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
